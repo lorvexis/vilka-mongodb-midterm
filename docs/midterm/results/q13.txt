@@ -1,0 +1,7 @@
+{
+  acknowledged: true,
+  insertedIds: {
+    '0': 'O91001',
+    '1': 'O91002'
+  }
+}

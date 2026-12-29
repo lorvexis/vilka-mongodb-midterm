@@ -1,0 +1,4 @@
+{
+  next: '7 Sauran St, Astana',
+  accepted: '12 Turan Ave, Astana'
+}

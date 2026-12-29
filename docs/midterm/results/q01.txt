@@ -1,0 +1,21 @@
+{
+  _id: 'O80421',
+  placedAt: ISODate('2026-09-18T07:14:00.000Z'),
+  status: 'ready',
+  lines: [
+    {
+      sku: 'M12',
+      name: 'Beef lagman',
+      qty: 2,
+      price: 2300
+    },
+    {
+      sku: 'M18',
+      name: 'Black tea',
+      qty: 1,
+      price: 450
+    }
+  ],
+  fee: 600,
+  total: 5650
+}

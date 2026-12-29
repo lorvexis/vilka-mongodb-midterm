@@ -1,0 +1,12 @@
+{
+  _id: 'R104',
+  name: 'Saryarka Kitchen',
+  menu: [
+    {
+      sku: 'M12',
+      name: 'Beef lagman',
+      price: 2450,
+      available: true
+    }
+  ]
+}

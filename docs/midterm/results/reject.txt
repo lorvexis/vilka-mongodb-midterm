@@ -1,0 +1,14 @@
+121 Document failed validation
+{
+  propertyName: 'fee',
+  details: [
+    {
+      operatorName: 'minimum',
+      specifiedAs: {
+        minimum: 0
+      },
+      reason: 'comparison failed',
+      consideredValue: -1
+    }
+  ]
+}

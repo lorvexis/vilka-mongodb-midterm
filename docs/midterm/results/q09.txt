@@ -1,0 +1,15 @@
+{
+  count: 20,
+  preview: [
+    {
+      _id: 'O90001',
+      total: 5500,
+      name: 'Saryarka Kitchen'
+    },
+    {
+      _id: 'O189999',
+      total: 8700,
+      name: 'Nomad Kitchen'
+    }
+  ]
+}

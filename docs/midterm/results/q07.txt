@@ -1,0 +1,12 @@
+[
+  {
+    _id: 'O80421',
+    status: 'picked_up',
+    address: '12 Turan Ave, Astana'
+  },
+  {
+    _id: 'O189944',
+    status: 'ready',
+    address: '34 Mangilik El Ave, Astana'
+  }
+]
