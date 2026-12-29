@@ -1,0 +1,1 @@
+{"name":"vilka-mongodb-midterm","version":"1.0.0","private":true,"dependencies":{"mongodb":"6.20.0"},"scripts":{"generate":"node data/generate.js","demo":"node --env-file=.env app/demo.js","build":"node --env-file=.env app/build.js","test":"node --env-file=.env app/check.js"}}
